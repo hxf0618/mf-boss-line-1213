@@ -12,7 +12,7 @@ The one line to your boss you would never send: your idea only became brilliant 
 python3 main.py
 ```
 
-Design note: The unsendable one line to a credit-taking boss. Built for this bounty in one sitting, kept deliberately small and self-contained so the entry does exactly what the brief asks and nothing it does not.
+Design note: The unsendable one line to a credit-taking boss. It opens like a polite Friday-evening question and ends by asking who gets the promotion, which is exactly why it can never be sent.
 
 ---
 
